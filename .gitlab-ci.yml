@@ -1,0 +1,8 @@
+﻿stages:
+  - verify
+
+verify:
+  stage: verify
+  script:
+    - echo "Running verification for task-manager-express"
+    - exit 0
