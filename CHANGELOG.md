@@ -18,4 +18,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Fixed
 
+- CI no longer swallows the test result (`npm test || true`), the GitLab pipeline runs the real tests, and the repo has a first `node:test` suite.
+
 ### Security

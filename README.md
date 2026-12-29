@@ -19,7 +19,7 @@ Docker-first where a Docker/Make setup exists (make verify, make up); otherwise 
 ```bash
 npm install
 # see package.json scripts (start/dev/test)
-npm test || true
+npm test
 ```
 
 ## Usage
