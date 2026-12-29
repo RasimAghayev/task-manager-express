@@ -1,1 +1,9 @@
-stages:   - verify  verify:   stage: verify   script:     - echo "Running verification for task-manager-express"     - exit 0
+stages:
+  - test
+
+test:
+  stage: test
+  image: node:20-alpine
+  script:
+    - npm install
+    - npm test
